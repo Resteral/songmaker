@@ -25,7 +25,7 @@ class AudioContextManager {
         return Tone.getContext();
     }
 
-    public getDestination(): Tone.DestinationClass {
+    public getDestination() {
         return Tone.getDestination();
     }
 }

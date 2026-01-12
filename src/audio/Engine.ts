@@ -1,12 +1,12 @@
 import * as Tone from 'tone';
-import { Clip, Track } from '../types';
+import type { Clip } from '../types';
 import audioContextManager from './AudioContextManager';
 import { mixer } from './Mixer';
 
 class AudioEngine {
     private players: Map<string, Tone.Player> = new Map();
     // eslint-disable-next-line @typescript-eslint/no-unused-vars
-    private tracks: Map<string, Track> = new Map();
+    // private tracks: Map<string, Track> = new Map();
 
     constructor() {
         audioContextManager.initialize();

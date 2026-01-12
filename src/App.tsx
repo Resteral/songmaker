@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import * as Tone from 'tone';
 import { Recorder } from './audio/Recorder';
-import { Clip, Track } from './types';
+import type { Clip, Track } from './types';
 import { Play, Square, Mic, Save } from 'lucide-react';
 import { audioEngine } from './audio/Engine';
 import './App.css';
